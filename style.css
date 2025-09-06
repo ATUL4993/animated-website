@@ -1,0 +1,519 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Gilroy';
+        }
+
+        *::selection {
+            background-color: black;
+            color: white;
+        }
+
+        html body {
+            width: 100%;
+            height: 100%;
+        }
+
+        .nav {
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 99;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            /* Align everything at top */
+        }
+
+        .nav-part1 {
+
+            height: 82px;
+            overflow: hidden;
+        }
+
+        .nav-part1 svg {
+            display: block;
+        }
+
+        .nav-part2 {
+            display: flex;
+            align-items: center;
+            /* Important: Align links + icons at top */
+            gap: 40px;
+        }
+
+        .nav-part2 .links {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-part2 .links a {
+            text-decoration: none;
+            text-transform: uppercase;
+            color: black;
+            font-size: 13px;
+            font-weight: 500;
+            line-height: 1;
+            /* Keep tight vertical spacing */
+        }
+
+        .nav-part2 .icons {
+            background-color: white;
+            border-radius: 25px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: flex-start;
+            /* Align icons to top */
+            gap: 20px;
+            height: auto;
+            /* Don't stretch vertically */
+        }
+
+        .nav-part2 .icons i {
+            font-size: 18px;
+            font-weight: 100;
+            margin: 0;
+            /* 🔥 REMOVE margin that might push down icons */
+            line-height: 1;
+            /* 🔧 Ensures tight alignment */
+        }
+
+        .cursor {
+            height: 250px;
+            width: 250px;
+            background-color: blanchedalmond;
+            position: fixed;
+            border-radius: 50%;
+            transform: translate(-50%, -50%)scale(0);
+            /* z-index: 9; */
+        }
+
+        .page1 {
+            min-height: 100vh;
+            position: relative;
+            width: 100%;
+            padding: 0 3vw;
+            padding-top: 15vh;
+            margin-top: 45px;
+            /* background-color: aqua; */
+        }
+
+
+        .page1 h1 {
+            /* font-family: Arial, Helvetica, sans-serif;
+    font-weight:800;
+    text-transform: uppercase;
+    font-size: 14vw;
+    line-height: 13vw;
+    padding-top: 50px;
+    letter-spacing: -15px; */
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 14vw;
+            line-height: 13vw;
+            letter-spacing: -15px;
+            /* border: 1px solid; */
+            /* margin-bottom: 40px; */
+        }
+
+        .image-container img {
+            height: 100vh;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        /* 
+.image-container .play {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 1vw;
+    background-color: black;
+    position: relative;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    opacity: 0;
+    scale: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+        .image-container .play {
+            width: 60px;
+            height: 60px;
+            /* padding: 1.5vw 0.9vw; */
+            border-radius: 50%;
+            font-size: 1vw;
+            /* padding: 3vw 2vw;
+    border-radius: 50%;
+    font-size: 2vw; */
+            background-color: black;
+            position: relative;
+            color: white;
+            font-family: Arial,
+                Helvetica,
+                sans-serif;
+            text-transform: uppercase;
+            opacity: 0;
+            scale: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .page2 {
+            /* height: auto; */
+            width: 100%;
+            padding: 3vw;
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        .page2 .elem {
+            position: relative;
+            height: 100%;
+            width: 32%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* background-color: red; */
+            overflow: hidden;
+        }
+
+        .elem img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            scale: 1.1;
+        }
+
+        .textarea {
+            margin: 35px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .small-line {
+            height: 0.1px;
+            border: 0.1px solid black;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            margin: 6px 0;
+        }
+
+        .line {
+            border: 0.5px solid black;
+            padding: 120px 0;
+            /* height: 1px; */
+            margin-top: 10px;
+        }
+
+        .textarea h1,
+        p {
+            margin-top: 10px;
+            margin-bottom: 10px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        .textarea h1 {
+            font-size: 50px;
+            font-weight: 800;
+
+        }
+
+        .textarea,
+        p {
+            font-size: 15px;
+            text-align: center;
+
+        }
+
+        .textarea .learnbtn {
+            margin: 15px 0;
+            color: black;
+            text-decoration: none;
+
+        }
+
+
+        .main .page2 .elem .dets {
+            border-radius: 20px;
+            height: 35px;
+            width: 80%;
+            background-color: antiquewhite;
+            position: absolute;
+            /* top: 50%;
+    left: 50%;
+    z-index: 9;
+    transform: translate(-50%, -50%); */
+
+        }
+
+        .main .page2 .elem .dets:hover {
+            height: 200px;
+            background-color: aliceblue;
+        }
+
+        .page3 {
+            min-height: 130vh;
+            width: 100vw;
+            position: relative;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            /* background-color: #F7F7F7; */
+        }
+
+        .child {
+            height: 60vh;
+            width: 45vw;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* background-color: red; */
+        }
+
+        .page3 .child img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+        }
+
+
+
+
+        @media (max-width:600px) {
+
+            .nav {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 15px;
+            }
+
+            .nav-part1 {
+                height: auto;
+                margin-bottom: 10px;
+            }
+
+            .nav-part2 {
+                display: flex;
+                /* 💡 Required */
+                flex-direction: column;
+                /* Stack vertically */
+                align-items: flex-start;
+                gap: 20px;
+                width: 100%;
+            }
+
+            .nav-part2 .links {
+                padding: 10px;
+                display: none;
+            }
+
+            .nav-part2 .links a {
+                font-size: 14px;
+                padding: 5px 0;
+            }
+
+            .nav-part2 .icons {
+                padding: 8px 15px;
+                gap: 15px;
+                display: flex;
+                /* 💡 Make sure it's flex */
+                align-items: flex-start;
+            }
+
+            .nav-part2 .icons i {
+                font-size: 16px;
+            }
+
+            .page1 {
+                padding: 0 2vw;
+                padding-top: 20vh;
+                /* background-color: aqua; */
+            }
+
+            .page1 h1 {
+                font-size: 14vw;
+                line-height: 13vw;
+                /* padding-top: 57px; */
+                letter-spacing: -4px;
+
+            }
+
+            .image-container {
+                margin-top: 1.5vw;
+            }
+
+            .image-container img {
+                height: 25vh;
+                width: 100%;
+                object-fit: cover;
+
+            }
+
+            /* 
+    .image-container .play {
+        width: 80px;
+        height: 80px;
+        font-size: 5vw;
+        border-radius: 50%;
+        background-color: black;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        opacity: 1;
+        scale: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center; 
+        
+        
+        
+    }*/
+
+
+            .image-container .play {
+                width: 55px;
+                height: 55px;
+                /* padding: 7.2vw 4.9vw; */
+                border-radius: 50%;
+                font-size: 2vw;
+                background-color: black;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                color: white;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                opacity: 1;
+                scale: 1;
+            }
+
+            .page1 {
+                min-height: 65vh;
+                /* background-color: red; */
+                /* position: relative;
+                width: 100%;
+                padding: 0 3vw;
+                padding-top: 15vh; */
+                /* background-color: aqua; */
+            }
+
+
+            .page2 {
+                /* height: 100vh; */
+                width: 100%;
+                padding: 3vw;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+
+            .page2 .elem {
+                height: 100%;
+                width: 100%;
+                padding: 15px;
+                margin-bottom: 16px;
+
+            }
+
+            .elem img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .textarea {
+                margin: 35px 0;
+            }
+
+            .textarea h1,
+            p {
+                margin-top: 10px;
+                margin-bottom: 10px;
+                text-align: center;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            .textarea h1 {
+                font-size: 48px;
+                font-weight: 800;
+
+            }
+
+            .textarea,
+            p {
+                font-size: 21px;
+                padding: 0 3px;
+                text-align: center;
+                margin-bottom: 15px;
+
+            }
+
+            .textarea .learnbtn {
+                margin: 15px 0;
+                color: black;
+                text-decoration: underline;
+
+            }
+
+
+
+
+
+
+            .page3 {
+                min-height: 130vh;
+                width: 100vw;
+                position: relative;
+                display: flex;
+                justify-content: space-evenly;
+                align-items: center;
+                flex-wrap: wrap;
+                background-color: #F7F7F7;
+            }
+
+            .child {
+                height: 50vh;
+                width: 88vw;
+                position: relative;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                /* background-color: red; */
+            }
+
+            .page3 .child img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                object-position: center;
+                display: block;
+            }
+
+        }
+    
